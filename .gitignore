@@ -1,0 +1,33 @@
+# Dependency directories
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE/Editor
+.vscode/
+.idea/
+
+# Database-related
+*.sqlite
+*.db
+/db/migrations/
+/db/seeds/
+
+# macOS
+.DS_Store
+
+# Optional (for TypeScript)
+# dist/
+# .vercel
